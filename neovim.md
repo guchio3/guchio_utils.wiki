@@ -8,7 +8,11 @@
 ```
 ctags -R --fields=+l --languages=python --python-kinds=-iv -f ./pylibs.tags $(python -c "import os, sys; print(' '.join('{}'.format(d) for d in sys.path if os.path.isdir(d)))")
 ```
-その後、pylibs.tags を ~/.config/nvim/ に配置し、↓ を dein.toml に追記
+その後、pylibs.tags を ~/.config/nvim/tags/ に配置し、↓ を dein.toml に追記 (下の書き方なら本来 lazy 用 file で管理すべきだがここまで調べるので kaggle できてないので一旦下で)
 ```
-aa
+# ctags tools
+[[plugins]]
+repo = 'ludovicchabant/vim-gutentags'
+on_ft = ['python']
+hook_add = 'set tags+=~/.config/nvim/tags/pylibs.tags'
 ```
