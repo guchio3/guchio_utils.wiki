@@ -1,4 +1,5 @@
-## server 側の設定
+# server 上の jupyter notebook を local で触る設定
+### server 側の設定
 ```
 cd ~/path/to/notebook/dir/
 jupyter notebook --generate-config
@@ -11,13 +12,12 @@ echo "c.NotebookApp.port = 8000" | sudo tee -a ~/.jupyter/jupyter_notebook_confi
 echo "c.NotebookApp.notebook_dir = '/home/naoya.taguchi/path/to/notebook/dir'" | sudo tee -a ~/.jupyter/jupyter_notebook_config.py
 ```
 
-
-## 使い方
+### 使い方
 instance の global ip を使って ${global ip}:8000 とかにアクセス
 
 
 
-## vim binding の設定
+# vim binding の設定
 ```
 # jupyter vim key-bind settings
 pip install jupyter_contrib_nbextensions
