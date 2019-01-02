@@ -14,3 +14,18 @@ echo "c.NotebookApp.notebook_dir = '/home/naoya.taguchi/path/to/notebook/dir'" |
 
 ## 使い方
 instance の global ip を使って ${global ip}:8000 とかにアクセス
+
+
+
+## vim binding の設定
+```
+# jupyter vim key-bind settings
+pip install jupyter_contrib_nbextensions
+jupyter contrib nbextension install --user
+mkdir -p $(jupyter --data-dir)/nbextensions
+git clone https://github.com/lambdalisue/jupyter-vim-binding $(jupyter --data-dir)/nbextensions/vim_binding
+jupyter nbextension enable vim_binding/vim_binding
+
+## edit vim_bindings setting as I can use C-c for exitting insert mode
+sed -i "s/      'Ctrl-C': false,  \/\/ To enable clipboard copy/\/\/      'Ctrl-C': false,  \/\/ To enable clipboard copy/g" /home/naoya.taguchi/.local/share/jupyter/nbextensions/vim_binding/vim_binding.js
+```
