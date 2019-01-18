@@ -2,6 +2,9 @@
 
 #### 設定方法
 
+### ctags について
+#### 基本
+tags を作りたい repo の home で `ctags -R` すると tags ができ、 `ctrl + ]` でジャンプできるようになる。この時 np とかの stl に関してはジャンプできないが、↓ を参考に gutentags を設定するとこれも可能になる。
 
 #### gutentags
 → を参考に pylibs.tags を次のコマンドで生成 (https://github.com/ludovicchabant/vim-gutentags/issues/179)
