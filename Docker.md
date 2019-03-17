@@ -3,6 +3,6 @@
 
 
 ## GPU
-
+→ https://blog.amedama.jp/entry/2017/04/03/235901 を参考にセットアップ。
 
 ## CPU
