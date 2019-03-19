@@ -2,6 +2,7 @@
 
 ## feature selection
 - null importance
+- 変動係数
 - plasticc の onodera-san method
     - (normed-gain + normed-split) で rank をつけ、top-10 + %3 番目の feature を使って作った３つの models を混ぜる
 
