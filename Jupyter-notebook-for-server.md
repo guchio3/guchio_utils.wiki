@@ -31,4 +31,6 @@ sed -i "s/      'Ctrl-C': false,  \/\/ To enable clipboard copy/\/\/      'Ctrl-
 ```
 
 # docker 内で jupyter notebook を立てる時
+```
 jupyter notebook --ip=0.0.0.0 --port 8888 --allow-root
+```
