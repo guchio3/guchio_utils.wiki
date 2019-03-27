@@ -20,5 +20,5 @@ LDA は効くが NMF は効かないことが多いらしい
 https://www.kaggle.com/c/talkingdata-adtracking-fraud-detection/discussion/56475
 https://www.slideshare.net/TakanoriHayashi3/talkingdata-adtracking-fraud-detection-challenge-1st-place-solution
 
-#### ２段階 target encoding
+#### ☆ ２段階 target encoding
 category A, B, ...、 target と相関の高い category Z、 target がある時、category Z を target encoding した値に対して category A, B, ... を encoding する。
