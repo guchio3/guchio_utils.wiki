@@ -16,6 +16,6 @@
 
 ## Categorical features
 #### Count Vectorizer での categorical vectorizer
-LDA は効くが NMF は効かないことが多いらしい
+LDA は効くが NMF は効かないことが多いらしい  
 https://www.kaggle.com/c/talkingdata-adtracking-fraud-detection/discussion/56475
 https://www.slideshare.net/TakanoriHayashi3/talkingdata-adtracking-fraud-detection-challenge-1st-place-solution
