@@ -13,3 +13,9 @@
 - SE は計算量増えないし毎回強いので入れるべき
 - shake-shake regularization (効いてる...？)
 - 大きい network の方が学習回数が少ない -> GPU 使用率的に増やすという選択...？
+
+## Categorical features
+#### Count Vectorizer での categorical vectorizer
+LDA は効くが NMF は効かないことが多いらしい
+https://www.kaggle.com/c/talkingdata-adtracking-fraud-detection/discussion/56475
+https://www.slideshare.net/TakanoriHayashi3/talkingdata-adtracking-fraud-detection-challenge-1st-place-solution
